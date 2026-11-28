@@ -19,6 +19,10 @@ body.in-iframe #toolbar {
   display: none;
 }
 
+body.in-iframe #stage-wrapper {
+  padding: 0;
+}
+
 #toolbar {
   height: 46px;
   padding: 0 16px;
@@ -35,6 +39,7 @@ body.in-iframe #toolbar {
   font-weight: 700;
   font-size: 1.05rem;
   color: #18181b;
+  letter-spacing: 0.02em;
 }
 
 #fullscreen-btn {
@@ -58,25 +63,23 @@ body.in-iframe #toolbar {
   width: 100%;
   height: 100%;
   min-height: 0;
-  background-color: #ffffff;
   display: flex;
   align-items: center;
   justify-content: center;
-  overflow: hidden;
+  padding: 12px;
+  background: #ffffff;
 }
 
 #player {
-  width: 100%;
-  height: 100%;
-  background-color: #ffffff;
   display: flex;
   align-items: center;
   justify-content: center;
+  width: 100%;
+  height: 100%;
 }
 
 ruffle-player {
   display: block;
-  width: 100% !important;
-  height: 100% !important;
-  background-color: #ffffff;
+  width: 100%;
+  height: 100%;
 }
