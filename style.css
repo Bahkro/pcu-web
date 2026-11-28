@@ -62,19 +62,21 @@ body.in-iframe #toolbar {
   display: flex;
   align-items: center;
   justify-content: center;
-  overflow: auto;
+  overflow: hidden;
 }
 
 #player {
+  width: 100%;
+  height: 100%;
   background-color: #ffffff;
   display: flex;
   align-items: center;
   justify-content: center;
-  margin: auto;
 }
 
 ruffle-player {
   display: block;
-  margin: auto;
+  width: 100% !important;
+  height: 100% !important;
   background-color: #ffffff;
 }
