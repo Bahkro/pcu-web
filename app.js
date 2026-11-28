@@ -13,6 +13,10 @@ window.addEventListener("DOMContentLoaded", () => {
 
   const ruffle = window.RufflePlayer.newest();
   const player = ruffle.createPlayer();
+  player.style.width = "100%";
+  player.style.height = "100%";
+
+  container.innerHTML = "";
   container.appendChild(player);
 
   player.load("assets/PCU.swf").catch((err) => {
