@@ -3,8 +3,7 @@ window.RufflePlayer.config = {
   autoplay: "on",
   unmuteOverlay: "visible",
   backgroundColor: "#ffffff",
-  wmode: "transparent",
-  letterbox: "off",
+  letterbox: "on",
   scale: "showAll"
 };
 
@@ -18,6 +17,8 @@ window.addEventListener("DOMContentLoaded", () => {
 
   const ruffle = window.RufflePlayer.newest();
   const player = ruffle.createPlayer();
+  player.style.width = "100%";
+  player.style.height = "100%";
 
   container.innerHTML = "";
   container.appendChild(player);
@@ -25,8 +26,7 @@ window.addEventListener("DOMContentLoaded", () => {
   player.load({
     url: "assets/PCU.swf",
     backgroundColor: "#ffffff",
-    wmode: "transparent",
-    letterbox: "off",
+    letterbox: "on",
     scale: "showAll"
   }).catch((err) => {
     console.error("Erreur lors du chargement de PCU.swf :", err);
