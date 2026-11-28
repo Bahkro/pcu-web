@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>PCU Web App</title>
+  <link rel="icon" type="image/png" href="assets/icon_192.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header id="toolbar">
+    <span class="app-title">PCU Web</span>
+    <button id="fullscreen-btn" type="button" title="Mode plein écran">⛶ Plein écran</button>
+  </header>
+
+  <main id="stage-wrapper">
+    <div id="player"></div>
+  </main>
+
+  <script src="https://unpkg.com/@ruffle-rs/ruffle"></script>
+  <script src="app.js"></script>
+</body>
+</html>
